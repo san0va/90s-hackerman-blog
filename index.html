@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H4CK3RM4N'S L41R - Underground Linux Chronicles</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💀</text></svg>">
+</head>
+<body>
+    <div class="terminal-container">
+        <div class="terminal-header">
+            <span class="terminal-title">root@hackerman:~$ cat /var/log/underground.log</span>
+            <div class="terminal-controls">
+                <span class="control minimize">_</span>
+                <span class="control maximize">□</span>
+                <span class="control close">×</span>
+            </div>
+        </div>
+        
+        <div class="terminal-content">
+            <div class="ascii-art">
+<pre>
+    ██╗  ██╗██╗  ██╗ ██████╗██╗  ██╗███████╗██████╗ ███╗   ███╗ █████╗ ███╗   ██╗
+    ██║  ██║██║  ██║██╔════╝██║ ██╔╝██╔════╝██╔══██╗████╗ ████║██╔══██╗████╗  ██║
+    ███████║███████║██║     █████╔╝ █████╗  ██████╔╝██╔████╔██║███████║██╔██╗ ██║
+    ██╔══██║╚════██║██║     ██╔═██╗ ██╔══╝  ██╔══██╗██║╚██╔╝██║██╔══██║██║╚██╗██║
+    ██║  ██║     ██║╚██████╗██║  ██╗███████╗██║  ██║██║ ╚═╝ ██║██║  ██║██║ ╚████║
+    ╚═╝  ╚═╝     ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
+                                                                                    
+                        [ UNDERGROUND LINUX CHRONICLES ]
+                           "In root we trust, in code we hack"
+</pre>
+            </div>
+
+            <div class="system-info">
+                <span class="prompt">root@hackerman:~$</span> <span class="command">uname -a</span><br>
+                Linux hackerman 2.0.36 #1 SMP Mon Aug 12 13:37:00 UTC 2025 i686 GNU/Linux<br>
+                <span class="prompt">root@hackerman:~$</span> <span class="command">whoami</span><br>
+                root<br>
+                <span class="prompt">root@hackerman:~$</span> <span class="command">uptime</span><br>
+                13:37:42 up 1337 days, 42:00, 1 user, load average: 0.31, 0.41, 0.59<br><br>
+            </div>
+
+            <div class="blog-header">
+                <h1 class="glitch" data-text="WELCOME TO THE UNDERGROUND">WELCOME TO THE UNDERGROUND</h1>
+                <p class="subtitle">[ Established 1995 ] - [ Elite Hackers Only ] - [ No Script Kiddies ]</p>
+                <div class="status-bar">
+                    <span class="status-item">STATUS: <span class="online">ONLINE</span></span>
+                    <span class="status-item">SECURITY: <span class="encrypted">ENCRYPTED</span></span>
+                    <span class="status-item">VISITORS: <span id="visitor-count">1337</span></span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <span class="prompt">root@hackerman:~$</span> <span class="command">ls -la /home/hackerman/blog/</span><br>
+                <div class="file-listing">
+                    <a href="#posts" class="nav-link">drwxr-xr-x 2 root root 4096 Aug 12 13:37 <span class="dir">posts/</span></a><br>
+                    <a href="#exploits" class="nav-link">-rwx------ 1 root root 2048 Aug 12 13:37 <span class="file">exploits.txt</span></a><br>
+                    <a href="#tools" class="nav-link">drwxr-xr-x 2 root root 4096 Aug 12 13:37 <span class="dir">tools/</span></a><br>
+                    <a href="#contact" class="nav-link">-rw-r--r-- 1 root root  512 Aug 12 13:37 <span class="file">contact.asc</span></a><br>
+                </div>
+            </nav>
+
+            <main class="content">
+                <section id="posts" class="section">
+                    <h2 class="section-title">
+                        <span class="prompt">root@hackerman:~$</span> <span class="command">cat posts/latest.log</span>
+                    </h2>
+                    
+                    <article class="post">
+                        <div class="post-header">
+                            <span class="timestamp">[2025-08-12 13:37:42]</span>
+                            <span class="log-level">[INFO]</span>
+                            <span class="post-title">The Art of Buffer Overflows in 2025</span>
+                        </div>
+                        <div class="post-content">
+                            <p>Fellow hackers, today we dive deep into the ancient art of buffer overflows. 
+                            While modern systems have ASLR and DEP, the fundamentals remain unchanged...</p>
+                            <pre class="code-block">
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main() {
+    char buffer[64];
+    printf("Enter your input: ");
+    gets(buffer); // Never use this in production!
+    printf("You entered: %s\n", buffer);
+    return 0;
+}</pre>
+                            <p>Remember: With great power comes great responsibility. Use your skills ethically.</p>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-header">
+                            <span class="timestamp">[2025-08-10 02:31:15]</span>
+                            <span class="log-level">[WARN]</span>
+                            <span class="post-title">Linux Kernel 6.x: New Attack Vectors</span>
+                        </div>
+                        <div class="post-content">
+                            <p>The latest kernel updates have introduced some interesting changes to the memory management subsystem...</p>
+                            <pre class="code-block">
+$ sudo dmesg | grep -i "protection"
+[    0.000000] Kernel/User page tables isolation: enabled
+[    0.000000] x86/pti: Unmapping kernel while in userspace</pre>
+                            <p>PTI is now enabled by default, but there are still ways around it if you know where to look...</p>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-header">
+                            <span class="timestamp">[2025-08-08 23:59:59]</span>
+                            <span class="log-level">[DEBUG]</span>
+                            <span class="post-title">Nostalgic: Remember When We Had to Compile Everything?</span>
+                        </div>
+                        <div class="post-content">
+                            <p>Kids these days with their package managers... Back in my day, we compiled everything from source!</p>
+                            <pre class="code-block">
+$ ./configure --prefix=/usr/local --enable-debug
+$ make -j$(nproc)
+$ sudo make install
+$ echo "Another 6 hours well spent..."</pre>
+                            <p>Those were the days when men were men and wrote their own device drivers.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="exploits" class="section">
+                    <h2 class="section-title">
+                        <span class="prompt">root@hackerman:~$</span> <span class="command">cat exploits.txt</span>
+                    </h2>
+                    <div class="warning-box">
+                        <p>⚠️ WARNING: The following information is for educational purposes only!</p>
+                        <p>Use responsibly and only on systems you own or have explicit permission to test.</p>
+                    </div>
+                    <div class="exploit-list">
+                        <div class="exploit-item">
+                            <span class="exploit-name">CVE-2025-1337</span> - Local privilege escalation via /proc/self/mem
+                        </div>
+                        <div class="exploit-item">
+                            <span class="exploit-name">CVE-2025-0day</span> - Remote code execution in popular web framework
+                        </div>
+                        <div class="exploit-item">
+                            <span class="exploit-name">CLASSIC-90s</span> - The good old ping of death (for nostalgia)
+                        </div>
+                    </div>
+                </section>
+
+                <section id="tools" class="section">
+                    <h2 class="section-title">
+                        <span class="prompt">root@hackerman:~$</span> <span class="command">ls -la tools/</span>
+                    </h2>
+                    <div class="tool-grid">
+                        <div class="tool-item">
+                            <span class="tool-name">nmap</span>
+                            <span class="tool-desc">Network discovery and security auditing</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">metasploit</span>
+                            <span class="tool-desc">Penetration testing framework</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">wireshark</span>
+                            <span class="tool-desc">Network protocol analyzer</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">john</span>
+                            <span class="tool-desc">Password cracking tool</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">aircrack-ng</span>
+                            <span class="tool-desc">WiFi security assessment</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">custom_exploit.py</span>
+                            <span class="tool-desc">My personal collection</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contact" class="section">
+                    <h2 class="section-title">
+                        <span class="prompt">root@hackerman:~$</span> <span class="command">cat contact.asc</span>
+                    </h2>
+                    <div class="contact-info">
+                        <pre class="pgp-key">
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Version: GnuPG v2.0.22 (GNU/Linux)
+
+mQENBFMxyz4BCADGkqNZ8v7s9rFhx8K2oE3vMjxK9...
+[REDACTED FOR SECURITY]
+...xK9mQENBFMxyz4BCADGkqNZ8v7s9rFhx8K2oE3vMjx
+-----END PGP PUBLIC KEY BLOCK-----</pre>
+                        <p>Contact methods (in order of preference):</p>
+                        <ul class="contact-list">
+                            <li>🔐 PGP encrypted email: hackerman@underground.onion</li>
+                            <li>📡 IRC: #hackerman on EFNet</li>
+                            <li>📞 Payphone: 1-800-HACK-NOW (emergencies only)</li>
+                            <li>🐦 Carrier pigeon (for maximum security)</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <div class="footer-content">
+                    <span class="prompt">root@hackerman:~$</span> <span class="command">echo "Stay curious, stay ethical"</span><br>
+                    Stay curious, stay ethical<br><br>
+                    <div class="footer-links">
+                        <span>© 1995-2025 Underground Linux Chronicles</span> |
+                        <span>Powered by: Coffee, Pizza & Insomnia</span> |
+                        <span>Best viewed in: Lynx browser</span>
+                    </div>
+                    <div class="visitor-stats">
+                        <span class="prompt">root@hackerman:~$</span> <span class="command">tail /var/log/access.log</span><br>
+                        127.0.0.1 - - [12/Aug/2025:13:37:42 +0000] "GET / HTTP/1.1" 200 1337<br>
+                        192.168.1.31 - - [12/Aug/2025:13:37:43 +0000] "GET /style.css HTTP/1.1" 200 2048<br>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

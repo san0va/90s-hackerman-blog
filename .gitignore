@@ -1,0 +1,24 @@
+# Browser screenshots and temporary files
+.browser_screenshots/
+*.log
+server.log
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git config (local)
+.git_config
